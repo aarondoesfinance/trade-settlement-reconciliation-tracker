@@ -5,8 +5,6 @@ Excel case study reconciling a custody ledger against a broker statement: 325 si
 
 An Excel case study that models the daily reconciliation a custodian's Securities Services team runs: comparing the **custody ledger** (the custodian's record of each trade) against the **broker statement** (the broker's record), finding every difference, ageing it against settlement, and tracking it to resolution.
 
-![Summary tab](summary.png)
-
 ## What it does
 
 - Generates **325 simulated ASX equity trades** across BHP, CBA, CSL, TLS, WES and MQG, priced between each day's real low and high (1 Oct to 30 Nov 2026).
