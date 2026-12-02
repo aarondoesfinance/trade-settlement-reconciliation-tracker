@@ -27,7 +27,6 @@ An Excel case study that models the daily reconciliation a custodian's Securitie
 
 | Tab | Purpose |
 |---|---|
-| README | Overview, method, assumptions |
 | Summary | Headline metrics, breaks by type, check against the key, chart |
 | Recon | The reconciliation: side-by-side values, break type, age, FAIL / AT RISK, status |
 | Custody | The custodian's 320 trades |
